@@ -1,0 +1,44 @@
+# Features
+**This will be the features that we are implementing.**
+
+**1. Implement a scoring system**
+* Add scoreboard
+* Build in-game scoring system
+
+**2. Add different levels of difficulty**
+* Easy
+* Medium
+* Hard
+
+**3. Create menus**
+* Main menu
+* Escape menu
+
+**4. Screens**
+* Main menu screen
+* End game screen
+* Rematch screen
+
+**5. UI**
+* Add background and game music
+* Add main menu and game image
+* Add winning and losing sound effect
+* Add difficulty selection sound effect
+
+# Individual Task Assignment
+
+**Darren**
+* Built in-game scoring system.
+* Add scoreboard.
+* Make an end game screen.
+
+**Sheldon**
+* Built all 3 difficulty modes.
+* Add rematch function at the end.
+
+**Jason**
+* Create main menu and pause menu.
+* Add background and game music.
+* Add main menu and game image.
+* Add winning and losing sound effect.
+* Add difficulty selection sound effect.
