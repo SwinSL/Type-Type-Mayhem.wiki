@@ -34,6 +34,7 @@
 
 **Sheldon**
 * Built all 3 difficulty modes; easy, medium and hard.
+* Establish and implement failing criteria.
 * Add rematch function at the end.
 
 **Jason**
