@@ -30,10 +30,10 @@
 **Darren**
 * Built in-game scoring system.
 * Add scoreboard.
-* Make an end game screen.
+* Make an end game screen detailing the stats and for registering score.
 
 **Sheldon**
-* Built all 3 difficulty modes.
+* Built all 3 difficulty modes; easy, medium and hard.
 * Add rematch function at the end.
 
 **Jason**
