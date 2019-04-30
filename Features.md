@@ -13,11 +13,13 @@
 **3. Create menus**
 * Main menu
 * Escape menu
+* Tutorial & Story menu
 
 **4. Screens**
 * Main menu screen
 * End game screen
 * Rematch screen
+* Tutorial & Story screen
 
 **5. UI**
 * Add background and game music
