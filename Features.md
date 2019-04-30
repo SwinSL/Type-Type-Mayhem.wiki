@@ -40,7 +40,7 @@
 * Add rematch function at the end.
 
 **Jason**
-* Create main menu and pause menu.
+* Create main menu, pause menu, and tutorial/story menu.
 * Add background and game music.
 * Add main menu and game image.
 * Add winning and losing sound effect.
