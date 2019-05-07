@@ -1,6 +1,8 @@
 # Welcome to the Keyboard-WarriorZ wiki!
 
-![Image of Product Board](https://user-images.githubusercontent.com/36907215/57275995-bd20d780-70d2-11e9-9787-2b67559441e6.PNG)
+## Product Vision Board:
+
+![Image of Product Vision Board](https://user-images.githubusercontent.com/36907215/57276907-7680ac80-70d5-11e9-8e93-497671c1065d.PNG)
 
 ## Project Vision:
 
