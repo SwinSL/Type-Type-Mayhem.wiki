@@ -7,10 +7,10 @@ Project Vision:
 Executive Summary
 The team is extending an existing game by ATBrackey called Falling Words Typing Game for our Distinction Task Project.
 
-Problem: 
+</br>Problem: 
 The primary problem is that the game itself is unfinished and our team can extend the game to become much more complete by adding on our own features over the existing game.
 
-Initial architecture: 
+Initial architecture:</br>
 ![Image of Initial Architecture](https://user-images.githubusercontent.com/36907215/57276150-47693b80-70d3-11e9-8e5b-6977b705809b.png)
 
 Scope / initial Requirements
