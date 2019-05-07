@@ -1,4 +1,7 @@
-# Welcome to the Keyboard-WarriorZ wiki!
+# Welcome to the Type Type Mayhem project wiki!
+The content below involves two things:
+* Product Vision Board
+* Project Vision
 
 ## Product Vision Board:
 
