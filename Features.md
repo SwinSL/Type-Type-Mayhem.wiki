@@ -27,6 +27,12 @@
 * Add winning and losing sound effect
 * Add difficulty selection sound effect
 
+**6.Add 2 Player Mode**
+
+**7.Implement random speed change.**
+
+**8.Add an invincibility bar that could be charged up**
+
 # Individual Task Assignment
 
 **Darren**
