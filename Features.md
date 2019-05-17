@@ -47,6 +47,9 @@
 * Built all 3 difficulty modes; easy, medium and hard.
 * Establish and implement failing criteria.
 * Add rematch function at the end.
+* Build 2 Player split screen mode.
+* Build an invincibility bar that can be toggled once player has collect enough points.
+* Implement random mid-game speed change
 
 **Jason**
 * Create main menu, pause menu, and tutorial/story menu.
