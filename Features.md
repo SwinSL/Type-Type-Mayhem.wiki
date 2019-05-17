@@ -6,9 +6,9 @@
 * Build in-game scoring system
 
 **2. Add different levels of difficulty**
-* Easy
-* Medium
-* Hard
+* Easy - Slow speed, with healthbuff and buffs to slow down the speed.
+* Medium - All of the above + Fast speed, words that will spawn more words if typed, words that will increase speed
+* Hard - All of the above + Faster speed, words that move around, words that will deduct hp if typed
 
 **3. Create menus**
 * Main menu
@@ -32,6 +32,9 @@
 **7.Implement random speed change.**
 
 **8.Add an invincibility bar that could be charged up**
+- Easy Mode - 10 points
+- Medium Mode - 20 points
+- Hard Mode - 30 points
 
 # Individual Task Assignment
 
